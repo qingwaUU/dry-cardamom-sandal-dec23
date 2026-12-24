@@ -1,15 +1,25 @@
-"""Broken Fig, Bare Wood — make.fun bounty entry.
+"""Broken Fig, Bare Wood — a kitchen perfumery entry for make.fun.
 
-Attempt 2 for the inspired-by Santal 33 formula contest. Attempt 1
-("Dry Cardamom Sandal") ranked 584/1740: a generic dry-spice sandalwood
-with a base-heavy 8.45g of 10.00g concentrate. This formula changes
-family: a green fig-leaf opening over creamy lactonic sandalwood, like
-a snapped fig branch bleeding milk onto a sun-warmed bench. The
-proportions are deliberately balanced on paper — top 2.00g, heart
-3.60g, base 4.40g — so the scent reads green, then milky-floral, then
-woody, instead of arriving as a wall of base materials. Dilution,
-staged maceration, and a patch-test safety note are all in the entry.
-Every section sums exactly: 2.00 + 3.60 + 4.40 = 10.00g concentrate.
+This is my second attempt at the inspired-by Santal 33 formula brief.
+The first try, "Dry Cardamom Sandal", landed at rank 584 of 1740: it
+walked the most obvious road — dry spice over sandalwood — and piled
+8.45g of its 10.00g concentrate into the base, so it read as a flat,
+heavy wall with no journey from first spray to dry-down.
+
+So I changed the fragrance family altogether. Instead of dry spice,
+this opens green: fig leaf snapped off the branch, milky sap beading
+on sun-warmed wood. The heart turns that greenness creamy and floral,
+and the base settles into a soft, lactonic sandalwood rather than a
+sharp cedar punch. It nods to the reference scent's creamy woods
+without copying its recipe.
+
+The balance is the other fix. The concentrate splits 2.00g top,
+3.60g heart and 4.40g base — near-even thirds that sum exactly to
+10.00g — so each stage gets its moment: green first, milky-floral in
+the middle, woody at the end. The entry itself carries the full gram
+weights, the 20% EDP dilution, staged mixing with a four-week
+maceration, and a patch-test safety note, all inside the limit.
+Running this file prints the entry and writes it to entry.txt.
 """
 
 import os

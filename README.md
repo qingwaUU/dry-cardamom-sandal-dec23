@@ -19,7 +19,7 @@ Why: balanced thirds, green-milky-woody arc, exact grams.
 
 ## Why
 
-Attempt 2. Attempt 1 ("Dry Cardamom Sandal") ranked 584/1740 with a generic dry-spice lane and a base-heavy 8.45g of 10.00g. This formula changes family to green fig-leaf over creamy lactonic sandalwood, with balanced 2.00/3.60/4.40 top/heart/base thirds, exact grams, staged maceration, and a stronger IFRA-plus-patch-test safety note.
+Attempt 2 takes a different road from attempt 1 ("Dry Cardamom Sandal", rank 584/1740), which played the obvious dry-spice-over-sandalwood lane and stacked 8.45g of its 10.00g concentrate in the base. This formula changes family to green fig leaf over creamy, lactonic sandalwood — a snapped branch bleeding milk onto warm wood — and rebalances the concentrate into near-even thirds (top 2.00g, heart 3.60g, base 4.40g) so the scent travels green, then milky-floral, then woody. Exact gram weights, a 20% EDP dilution, staged mixing with four weeks of maceration, and an IFRA-plus-patch-test safety note all fit inside the 1000-character limit.
 
 ## Run
 
