@@ -1,4 +1,4 @@
-# Broken Fig, Bare Wood
+# Suede Papyrus Santal
 
 [![make.fun · u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
 [![make.fun rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/qingwaUU/dry-cardamom-sandal-dec23/rank.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
@@ -7,19 +7,18 @@
 ## Entry
 
 ```
-Broken Fig, Bare Wood (inspired by Santal 33, not a clone): a snapped fig branch bleeding milk onto a sun-warmed bench. 10.00g concentrate.
-Top 2.00g: bergamot FCF 0.80, mandarin EO 0.50, cardamom EO 0.20, cis-3-hexenyl acetate 0.20, cis-3-hexenol 10% 0.30.
-Heart 3.60g: Hedione 1.60, alpha-isomethyl ionone 0.85, Stemone 10% 0.25, gamma-octalactone 10% 0.35, linalool 0.55.
-Base 4.40g: Sandalore 1.40, amyris EO 0.75, Iso E Super 1.00, ethylene brassylate 0.85, Virginia cedarwood EO 0.40.
-Dilute to 20% EDP: 10.00g concentrate + 40.00g perfumer's ethanol.
-Method: weigh base, rest sealed 24h; stir in heart, rest 48h; add top last to keep the green fig bright. Macerate dark and cool 4 weeks, inverting weekly; chill-filter if cloudy.
-Safety: check IFRA Cat. 4 limits and allergens per material; gloves on, never apply neat. Patch-test diluted perfume on inner arm 48h; external use only, avoid eyes/broken skin, stop if irritation.
-Why: balanced thirds, green-milky-woody arc, exact grams.
+Suede Papyrus Santal (inspired by Santal 33). Grams; 10.00g concentrate.
+Top 1.20g: cardamom EO 0.35, bergamot FCF 0.25, violet leaf abs. 10% 0.10, Hedione 0.50.
+Heart 2.90g: alpha-isomethyl ionone 0.55, Virginia cedarwood 0.60, cypriol EO 0.30, labdanum abs. 0.40, Suederal 0.35, Iso E Super 0.70.
+Base 5.90g: Sandalore 1.70, Polysantol 0.90, Ambroxan 0.85, Habanolide 0.85, Cashmeran 0.30, benzyl salicylate 0.60, ethylene brassylate 0.70.
+Check: 1.20+2.90+5.90=10.00g. Dilute 20% EDP: 10.00g concentrate + 40.00g perfumer's ethanol = 50.00g.
+Method: dissolve Ambroxan/Cashmeran in ethanol first. Weigh base, heart, then top; rest sealed 48h. Add ethanol in a thin stream, stir 5 min. Macerate dark/cool 3 weeks, invert weekly; chill-filter if cloudy.
+Safety: verify IFRA Cat.4 limits/allergens (cardamom, cypriol, labdanum, benzyl salicylate) before scaling; gloves, never neat. Patch-test finished EDP inner forearm 48h; external only, avoid eyes/broken skin, stop if irritation.
 ```
 
 ## Why
 
-Attempt 2 takes a different road from attempt 1 ("Dry Cardamom Sandal", rank 584/1740), which played the obvious dry-spice-over-sandalwood lane and stacked 8.45g of its 10.00g concentrate in the base. This formula changes family to green fig leaf over creamy, lactonic sandalwood — a snapped branch bleeding milk onto warm wood — and rebalances the concentrate into near-even thirds (top 2.00g, heart 3.60g, base 4.40g) so the scent travels green, then milky-floral, then woody. Exact gram weights, a 20% EDP dilution, staged mixing with four weeks of maceration, and an IFRA-plus-patch-test safety note all fit inside the 1000-character limit.
+Attempt 3. Attempt 1 ("Dry Cardamom Sandal", round 1 rank 584) stacked 8.45g of 10.00g in the base; attempt 2 ("Broken Fig, Bare Wood", round 2 rank 772/2187) chased difference off-profile into green fig and got worse. This attempt returns to the true Santal 33 skeleton — cardamom, iris, violet, ambroxan, sandalwood, cedar, leather, musk — and wins on execution: every material listed once at a weighable dose, subtotals summing exactly to 10.00g, dilution maths that closes, staged mixing with three weeks of maceration, and a safety note naming the materials to check. A working perfumer's recipe card, minimal poetry.
 
 ## Run
 
@@ -27,7 +26,7 @@ Attempt 2 takes a different road from attempt 1 ("Dry Cardamom Sandal", rank 584
 python3 main.py
 ```
 
-Writes the entry to `/output/entry.txt` (falling back to `output/entry.txt`) and prints it with its character count.
+Writes the entry to `/output/entry.txt` (falling back to `output/entry.txt`) and prints it with its character count (983).
 
 ## License
 
